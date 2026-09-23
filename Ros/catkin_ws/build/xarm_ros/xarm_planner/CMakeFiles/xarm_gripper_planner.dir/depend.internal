@@ -14,9 +14,6 @@ xarm_ros/xarm_planner/CMakeFiles/xarm_gripper_planner.dir/src/xarm_gripper_plann
  /home/ubuntu/catkin_ws/devel/include/moveit_msgs/DisplayRobotState.h
  /home/ubuntu/catkin_ws/devel/include/moveit_msgs/DisplayTrajectory.h
  /home/ubuntu/catkin_ws/devel/include/moveit_msgs/GenericTrajectory.h
- /home/ubuntu/catkin_ws/devel/include/moveit_msgs/GetPlanningScene.h
- /home/ubuntu/catkin_ws/devel/include/moveit_msgs/GetPlanningSceneRequest.h
- /home/ubuntu/catkin_ws/devel/include/moveit_msgs/GetPlanningSceneResponse.h
  /home/ubuntu/catkin_ws/devel/include/moveit_msgs/Grasp.h
  /home/ubuntu/catkin_ws/devel/include/moveit_msgs/GripperTranslation.h
  /home/ubuntu/catkin_ws/devel/include/moveit_msgs/JointConstraint.h
@@ -33,21 +30,9 @@ xarm_ros/xarm_planner/CMakeFiles/xarm_gripper_planner.dir/src/xarm_gripper_plann
  /home/ubuntu/catkin_ws/devel/include/moveit_msgs/MoveGroupResult.h
  /home/ubuntu/catkin_ws/devel/include/moveit_msgs/MoveItErrorCodes.h
  /home/ubuntu/catkin_ws/devel/include/moveit_msgs/ObjectColor.h
- /home/ubuntu/catkin_ws/devel/include/moveit_msgs/OrientationConstraint.h
  /home/ubuntu/catkin_ws/devel/include/moveit_msgs/PickupGoal.h
  /home/ubuntu/catkin_ws/devel/include/moveit_msgs/PlaceGoal.h
- /home/ubuntu/catkin_ws/devel/include/moveit_msgs/PlaceLocation.h
- /home/ubuntu/catkin_ws/devel/include/moveit_msgs/PlannerInterfaceDescription.h
- /home/ubuntu/catkin_ws/devel/include/moveit_msgs/PlanningOptions.h
- /home/ubuntu/catkin_ws/devel/include/moveit_msgs/PlanningScene.h
- /home/ubuntu/catkin_ws/devel/include/moveit_msgs/PlanningSceneComponents.h
- /home/ubuntu/catkin_ws/devel/include/moveit_msgs/PlanningSceneWorld.h
- /home/ubuntu/catkin_ws/devel/include/moveit_msgs/PositionConstraint.h
- /home/ubuntu/catkin_ws/devel/include/moveit_msgs/RobotState.h
- /home/ubuntu/catkin_ws/devel/include/moveit_msgs/RobotTrajectory.h
  /home/ubuntu/catkin_ws/devel/include/moveit_msgs/TrajectoryConstraints.h
- /home/ubuntu/catkin_ws/devel/include/moveit_msgs/VisibilityConstraint.h
- /home/ubuntu/catkin_ws/devel/include/moveit_msgs/WorkspaceParameters.h
  /home/ubuntu/catkin_ws/devel/include/xarm_planner/exec_plan.h
  /home/ubuntu/catkin_ws/devel/include/xarm_planner/exec_planRequest.h
  /home/ubuntu/catkin_ws/devel/include/xarm_planner/exec_planResponse.h
@@ -148,12 +133,27 @@ xarm_ros/xarm_planner/CMakeFiles/xarm_gripper_planner.dir/src/xarm_gripper_plann
  /opt/ros/noetic/include/moveit/transforms/transforms.h
  /opt/ros/noetic/include/moveit/utils/lexical_casts.h
  /opt/ros/noetic/include/moveit/utils/moveit_error_code.h
+ /opt/ros/noetic/include/moveit_msgs/GetPlanningScene.h
+ /opt/ros/noetic/include/moveit_msgs/GetPlanningSceneRequest.h
+ /opt/ros/noetic/include/moveit_msgs/GetPlanningSceneResponse.h
  /opt/ros/noetic/include/moveit_msgs/LoadMap.h
  /opt/ros/noetic/include/moveit_msgs/LoadMapRequest.h
  /opt/ros/noetic/include/moveit_msgs/LoadMapResponse.h
+ /opt/ros/noetic/include/moveit_msgs/OrientationConstraint.h
+ /opt/ros/noetic/include/moveit_msgs/PlaceLocation.h
+ /opt/ros/noetic/include/moveit_msgs/PlannerInterfaceDescription.h
+ /opt/ros/noetic/include/moveit_msgs/PlanningOptions.h
+ /opt/ros/noetic/include/moveit_msgs/PlanningScene.h
+ /opt/ros/noetic/include/moveit_msgs/PlanningSceneComponents.h
+ /opt/ros/noetic/include/moveit_msgs/PlanningSceneWorld.h
+ /opt/ros/noetic/include/moveit_msgs/PositionConstraint.h
+ /opt/ros/noetic/include/moveit_msgs/RobotState.h
+ /opt/ros/noetic/include/moveit_msgs/RobotTrajectory.h
  /opt/ros/noetic/include/moveit_msgs/SaveMap.h
  /opt/ros/noetic/include/moveit_msgs/SaveMapRequest.h
  /opt/ros/noetic/include/moveit_msgs/SaveMapResponse.h
+ /opt/ros/noetic/include/moveit_msgs/VisibilityConstraint.h
+ /opt/ros/noetic/include/moveit_msgs/WorkspaceParameters.h
  /opt/ros/noetic/include/moveit_visual_tools/moveit_visual_tools.h
  /opt/ros/noetic/include/object_recognition_msgs/ObjectType.h
  /opt/ros/noetic/include/octomap/AbstractOcTree.h
