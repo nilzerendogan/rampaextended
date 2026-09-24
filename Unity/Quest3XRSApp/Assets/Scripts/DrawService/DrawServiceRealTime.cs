@@ -45,6 +45,7 @@ public class DrawServiceRealTime: MonoBehaviour
     private bool collisionDetectedinTrajectory = false;
 
     public GameObject collisionIndicatorPrefab;
+    public WorkspaceBoundaryVisualizer workspaceBoundary;
     private List<GameObject> collisionIndicators = new List<GameObject>();
 
     [Header("RAMPA Anti-Drift Configuration")]
@@ -87,6 +88,24 @@ public class DrawServiceRealTime: MonoBehaviour
         executeOnRealRobotButton.SetActive(false);
 
         ResetDrawingState();
+
+        // Boundary'i pinch beklemeden baştan göster, kullanıcı çizmeye
+        // başlamadan önce elinin sınıra göre konumunu görebilsin
+        if (workspaceBoundary != null)
+            workspaceBoundary.ShowBoundary();
+    }
+
+    private void Update()
+    {
+        // Elin pozisyonunu pinch durumundan bağımsız her frame güncelle,
+        // böylece boundary çizim başlamadan önce de elin konumunu yansıtır
+        if (workspaceBoundary != null && hand != null)
+        {
+            Vector3 localHandPos = robotBaseTransform != null ?
+                robotBaseTransform.InverseTransformPoint(hand.PointerPose.position) : hand.PointerPose.position;
+
+            workspaceBoundary.UpdateHandPosition(localHandPos);
+        }
     }
 
     public void HandleAddContextButton() {
