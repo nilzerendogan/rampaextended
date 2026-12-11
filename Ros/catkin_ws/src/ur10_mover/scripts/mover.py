@@ -446,7 +446,9 @@ move_group = moveit_commander.MoveGroupCommander(group_name)
 gripper_client = actionlib.SimpleActionClient(
     '/xarm/xarm_gripper/gripper_action', GripperCommandAction
 )
-gripper_client.wait_for_server()
+gripper_available = gripper_client.wait_for_server(rospy.Duration(5.0))
+if not gripper_available:
+    rospy.logwarn("Gripper action server not found (simulation). Gripper commands will be skipped.")
 rospy.sleep(2)
 if __name__ == "__main__":
     moveit_server()

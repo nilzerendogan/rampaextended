@@ -64,7 +64,7 @@ MIN_ACCEPTABLE_FRACTION = 0.3
 # gecikmesini düşürüp ghost'un ele daha az gecikmeyle tepki vermesini sağlar.
 # NOT: self-collision kontrolü de devre dışı kalıyor — kolun kendine
 # çarpmasına karşı artık hiçbir yazılımsal koruma yok.
-REALTIME_CARTESIAN_EEF_STEP = 0.1
+REALTIME_CARTESIAN_EEF_STEP = 0.01
 # Real-time'da hedefin sadece %30'una kadar giden bir plan bile kabul
 # edilip yürütülüyor. Bu, el çok hızlı hareket ettiğinde kolun hedefin
 # önemli ölçüde gerisinde bir noktada durabileceği anlamına gelir.
@@ -137,7 +137,7 @@ def plan_trajectory(move_group, destination_pose, start_joint_angles, use_cartes
         return plan
     waypoints = [copy.deepcopy(destination_pose)]
     (plan, fraction) = move_group.compute_cartesian_path(
-        waypoints, REALTIME_CARTESIAN_EEF_STEP, avoid_collisions=False
+        waypoints, REALTIME_CARTESIAN_EEF_STEP, avoid_collisions=True
     )
     if fraction < REALTIME_MIN_ACCEPTABLE_FRACTION or not plan.joint_trajectory.points:
         rospy.logwarn(
